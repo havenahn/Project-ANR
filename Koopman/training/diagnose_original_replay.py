@@ -35,7 +35,7 @@ def main():
     )
     parser.add_argument(
         "--checkpoint", type=Path,
-        default=KOOPMAN_DIR / "models" / "model42.pt"
+        default=KOOPMAN_DIR / "models" / "model_h4.pt"
     )
     parser.add_argument("--batch-size", type=int, default=8192)
     parser.add_argument("--max-trajectories", type=int, default=0,

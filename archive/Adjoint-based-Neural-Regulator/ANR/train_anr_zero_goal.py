@@ -18,13 +18,11 @@ PROJECT_ROOT = Path.home() / "Project_ANR"
 
 KOOPMAN_REPO = (
     PROJECT_ROOT
-    / "Koopman-for-Dynamic-Planar-Manipulation-1.0.0"
-    / "circle_slider"
-    / "bilinear"
-    / "nn_multistep_loss_1_bilinear_mu035_copy"
+    / "Koopman"
+    / "models"
 )
 
-CHECKPOINT = KOOPMAN_REPO / "model.pt"
+CHECKPOINT = KOOPMAN_REPO / "model_h4.pt"
 
 
 def load_frozen_koopman():

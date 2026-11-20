@@ -13,7 +13,7 @@ KOOPMAN_REPO = (
     / "nn_multistep_loss_1_bilinear_mu035_copy"
 )
 
-CHECKPOINT = KOOPMAN_REPO / "model.pt"
+CHECKPOINT = KOOPMAN_REPO / "model_h4.pt"
 
 model, device = load_koopman_model(CHECKPOINT)
 
